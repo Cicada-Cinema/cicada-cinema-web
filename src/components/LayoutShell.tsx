@@ -32,7 +32,7 @@ export function LayoutShell({
       <main className="flex-1">
         <Banner />
         {label && (
-          <div className="max-w-3xl mx-auto px-6 pt-6">
+          <div className="page-container pt-6">
             <PageBreadcrumb items={[{ label }]} />
           </div>
         )}
