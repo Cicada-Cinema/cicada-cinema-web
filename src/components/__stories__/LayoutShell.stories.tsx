@@ -6,14 +6,11 @@ import type { NavLink } from "@/types/nav";
 const navLinks: NavLink[] = [
   { href: "/showtimes", label: "Showtimes" },
   { href: "/archive", label: "Archive" },
-  { href: "/newsletter", label: "Newsletter" },
   {
     label: "About Us",
     children: [
       { href: "/mission", label: "Our Mission" },
       { href: "/get-involved", label: "Get Involved" },
-      { href: "/membership", label: "Membership" },
-      { href: "/rental", label: "Rental" },
       { href: "/contact", label: "Contact Us" },
     ],
   },
