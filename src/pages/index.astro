@@ -1,5 +1,6 @@
 ---
 import { NewsletterSignup } from "@/components/NewsletterSignup";
+import TwoPhotoGrid from "@/components/TwoPhotoGrid.astro";
 import Layout from "../layouts/Layout.astro";
 import { Button } from "@/components/ui/button";
 ---
@@ -46,24 +47,22 @@ import { Button } from "@/components/ui/button";
     <NewsletterSignup client:load />
   </section>
 
-  <section class="grid md:grid-cols-2">
-    <img
-      src="/img/screening-warehouse.webp"
-      alt="An audience seated in a warehouse venue, facing a screen showing the Cicada Cinema logo"
-      width="1920"
-      height="1280"
-      loading="lazy"
-      class="h-70 w-full object-cover md:h-105"
-    />
-    <img
-      src="/img/screening-barrel-room.webp"
-      alt="Silhouettes watching the Cicada Cinema logo on a screen beside stacked barrels"
-      width="1280"
-      height="960"
-      loading="lazy"
-      class="h-70 w-full object-cover md:h-105"
-    />
-  </section>
+  <TwoPhotoGrid
+    photos={[
+      {
+        src: "/img/screening-warehouse.webp",
+        alt: "An audience seated in a warehouse venue, facing a screen showing the Cicada Cinema logo",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        src: "/img/screening-barrel-room.webp",
+        alt: "Silhouettes watching the Cicada Cinema logo on a screen beside stacked barrels",
+        width: 1280,
+        height: 960,
+      },
+    ]}
+  />
 
   <section class="page-container py-16 space-y-4">
     <h2 class="text-2xl font-semibold">Unique movie-going experiences</h2>
