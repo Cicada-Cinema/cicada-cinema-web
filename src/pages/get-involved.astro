@@ -1,5 +1,6 @@
 ---
 import { ImageWithText } from "@/components/ImageWithText";
+import { buttonVariants } from "@/components/ui/button";
 import Layout from "../layouts/Layout.astro";
 ---
 
@@ -40,6 +41,9 @@ import Layout from "../layouts/Layout.astro";
         aliquam nisl nisl eget nisl. Cras venenatis, nisl eget ultricies
         tincidunt.
       </p>
+      <a href="#signup" class={buttonVariants({ size: "lg" })}>
+        Sign Up
+      </a>
     </ImageWithText>
     <ImageWithText
       heading="Donate to Cicada Cinema"
@@ -56,6 +60,14 @@ import Layout from "../layouts/Layout.astro";
         aliquam nisl, eget aliquam nisl nisl eget nisl. Praesent commodo cursus
         magna, vel scelerisque nisl consectetur et.
       </p>
+      <a
+        href="https://www.paypal.com/ncp/payment/J7TM6CWVH59QL"
+        target="_blank"
+        rel="noopener noreferrer"
+        class={buttonVariants({ size: "lg" })}
+      >
+        Donate
+      </a>
     </ImageWithText>
   </section>
 </Layout>
