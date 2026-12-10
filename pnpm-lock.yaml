@@ -78,9 +78,6 @@ importers:
       '@storybook/addon-docs':
         specifier: ^10.6.9
         version: 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react@19.3.1))
-      '@storybook/addon-onboarding':
-        specifier: ^10.6.9
-        version: 10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react@19.3.1))
       '@storybook/addon-vitest':
         specifier: ^10.6.9
         version: 10.6.9(@vitest/browser-playwright@4.1.10)(@vitest/browser@4.1.10)(react@19.3.1)(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react@19.3.1))(vitest@4.1.11)
@@ -1947,11 +1944,6 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
-
-  '@storybook/addon-onboarding@10.6.9':
-    resolution: {integrity: sha512-igHLiJFgL4gsbbnKZRK/VyqbQQx1R94SNRvlY+Io5y65CJDqAzPfz75XYc8id6gYO+AM+hOPnUCfNfsiJD3kEw==}
-    peerDependencies:
-      storybook: ^10.6.9
 
   '@storybook/addon-themes@10.6.9':
     resolution: {integrity: sha512-U0WbLiPFHtPtVxS1vopaDRV8cy3vd/zIeyb46Wgxd8620xV+E8mnIxHkWP4rkl4dCs0qKibV8VaWcfII2dQsmw==}
@@ -6600,10 +6592,6 @@ snapshots:
       '@types/react': 19.3.3
     transitivePeerDependencies:
       - '@types/react-dom'
-
-  '@storybook/addon-onboarding@10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react@19.3.1))':
-    dependencies:
-      storybook: 10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react@19.3.1)
 
   '@storybook/addon-themes@10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react@19.3.1))':
     dependencies:
