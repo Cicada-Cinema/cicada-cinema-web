@@ -105,8 +105,6 @@ The site is deployed through Cloudflare Workers, configured in [`wrangler.jsonc`
 To deploy manually as a fallback (both scripts build the site first):
 
 ```sh
-pnpm run deploy           # production
-pnpm run deploy:preview   # upload a version without making it live
+pnpm deploy:prod      # production
+pnpm deploy:preview   # upload a version without making it live
 ```
-
-Use `pnpm run deploy`, not `pnpm deploy`, which is a built-in pnpm command that does something else.
