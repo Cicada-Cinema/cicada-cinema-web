@@ -10,7 +10,8 @@ etc.) — read those instead of copying them here, so this file can't go stale.
   and `test:unit`; run the same before opening a PR.
 - `pnpm test` also runs the Storybook browser tests, which need
   `pnpm exec playwright install chromium`. Use `pnpm test:unit` for unit tests only.
-- `pnpm deploy` does NOT build first. Run `pnpm build` before it.
+- Deploy with `pnpm run deploy`. Plain `pnpm deploy` is a built-in pnpm command
+  that does not run the script.
 
 ## Conventions
 
