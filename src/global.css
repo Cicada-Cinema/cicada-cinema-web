@@ -131,3 +131,8 @@
     @apply text-primary underline underline-offset-4 hover:opacity-80;
   }
 }
+
+/* Shared horizontal bounds for the breadcrumb and page sections. */
+@utility page-container {
+  @apply mx-auto max-w-3xl px-6 lg:max-w-5xl xl:max-w-6xl 2xl:max-w-7xl min-[120rem]:max-w-360;
+}

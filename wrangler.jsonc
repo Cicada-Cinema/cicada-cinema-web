@@ -16,4 +16,10 @@
   "kv_namespaces": [
     { "binding": "SESSION", "id": "161f170c4d6a456c8bf56bf57d8b9ef1" },
   ],
+  "previews": {
+    "kv_namespaces": [
+      // Separate namespace so preview branches never touch production sessions
+      { "binding": "SESSION", "id": "0081eb78430945d0be7d9e3143ad9e14" },
+    ],
+  },
 }

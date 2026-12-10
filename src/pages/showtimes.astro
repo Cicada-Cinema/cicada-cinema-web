@@ -1,7 +1,5 @@
 ---
-import { Banner } from "@/components/Banner";
-import { PageBreadcrumb } from "@/components/PageBreadcrumb";
-import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
+import SimpleTixCalendar from "@/components/simpletix/SimpleTixCalendar.astro";
 import Layout from "../layouts/Layout.astro";
 ---
 
@@ -17,16 +15,12 @@ import Layout from "../layouts/Layout.astro";
     src="https://embed.prod.simpletix.com/assets/widget/widget.min.js?t=2026.08.14"
     defer
   ></script>
-  <Banner />
-  <div class="max-w-3xl mx-auto px-6 pt-6">
-    <PageBreadcrumb items={[{ label: "Showtimes" }]} />
-  </div>
-  <section class="max-w-3xl mx-auto px-6 py-16">
-    <h1 class="text-4xl font-bold">Now Showing at Cicada Cinema</h1>
-    <SimpleTixMonthlyPinboard />
+  <section class="page-container pt-16">
+    <h1 class="text-4xl font-bold mb-8">Screenings Calendar</h1>
+    <SimpleTixCalendar />
   </section>
 
-  <section class="max-w-3xl mx-auto px-6 py-16 space-y-4">
+  <section class="page-container pb-16 pt-12 space-y-4">
     <h2 class="text-2xl font-semibold">Before You Go</h2>
     <p class="mb-4 leading-relaxed">
       Pellentesque habitant morbi tristique senectus et netus et malesuada fames

@@ -19,10 +19,7 @@ interface FooterProps {
   letterboxdUrl?: string;
 }
 
-const defaultLinks: FooterLink[] = [
-  { href: "/contact", label: "Contact Us" },
-  { href: "/newsletter", label: "Newsletter" },
-];
+const defaultLinks: FooterLink[] = [{ href: "/contact", label: "Contact Us" }];
 
 export function Footer({
   links = defaultLinks,

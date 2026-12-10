@@ -1,15 +1,10 @@
 ---
-import { Banner } from "@/components/Banner";
-import { PageBreadcrumb } from "@/components/PageBreadcrumb";
+import { PhotoGrid } from "@/components/PhotoGrid";
 import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title="Our Mission | Cicada Cinema">
-  <Banner />
-  <div class="max-w-3xl mx-auto px-6 pt-6">
-    <PageBreadcrumb items={[{ label: "Our Mission" }]} />
-  </div>
-  <section class="max-w-3xl mx-auto px-6 py-16">
+  <section class="page-container py-16">
     <h1 class="text-4xl font-bold mb-6">Our Mission</h1>
     <p class="mb-4 leading-relaxed">
       Cicada Cinema is a nonprofit movie theater in Bloomington, IN. Our mission
@@ -20,7 +15,24 @@ import Layout from "../layouts/Layout.astro";
     </p>
   </section>
 
-  <section class="max-w-3xl mx-auto px-6 py-16">
+  <PhotoGrid
+    photos={[
+      {
+        src: "/img/screening-warehouse.webp",
+        alt: "An audience seated in a warehouse venue, facing a screen showing the Cicada Cinema logo",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        src: "/img/screening-barrel-room.webp",
+        alt: "Silhouettes watching the Cicada Cinema logo on a screen beside stacked barrels",
+        width: 1280,
+        height: 960,
+      },
+    ]}
+  />
+
+  <section class="page-container py-16">
     <h2 class="text-3xl font-bold mb-6">About Cicada Cinema</h2>
     <p class="mb-4 leading-relaxed">
       Cicada Cinema is a volunteer run 501(c)(3) non profit movie theater

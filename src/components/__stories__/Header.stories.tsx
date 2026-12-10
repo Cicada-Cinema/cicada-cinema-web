@@ -7,14 +7,11 @@ const logoSrc = "/Cicada_Cinema_2024_icon_5-circle-white_80x@2x.avif";
 const defaultNavLinks: NavLink[] = [
   { href: "/showtimes", label: "Showtimes" },
   { href: "/archive", label: "Archive" },
-  { href: "/newsletter", label: "Newsletter" },
   {
     label: "About Us",
     children: [
       { href: "/mission", label: "Our Mission" },
       { href: "/get-involved", label: "Get Involved" },
-      { href: "/membership", label: "Membership" },
-      { href: "/rental", label: "Rental" },
       { href: "/contact", label: "Contact Us" },
     ],
   },
@@ -63,9 +60,6 @@ export const Default: Story = {
     await expect(
       canvas.getByRole("link", { name: /archive/i }),
     ).toHaveAttribute("href", "/archive");
-    await expect(
-      canvas.getByRole("link", { name: /newsletter/i }),
-    ).toHaveAttribute("href", "/newsletter");
 
     const aboutUsTrigger = canvas.getByRole("button", { name: /about us/i });
     await expect(aboutUsTrigger).toBeVisible();

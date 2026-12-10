@@ -1,21 +1,43 @@
 import type { ReactNode } from "react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
+import { Banner } from "./Banner";
+import { PageBreadcrumb } from "./PageBreadcrumb";
+import { getBreadcrumbLabel } from "@/lib/breadcrumb";
 import type { NavLink } from "@/types/nav";
 
-/** Props for the root layout wrapper that composes Header, main content, and Footer. */
+/** Props for the root layout wrapper that composes Header, Banner, breadcrumb, main content, and Footer. */
 interface LayoutShellProps {
-  /** Page content rendered inside the main element. */
+  /** Page content rendered inside the main element, below the banner and breadcrumb. */
   children?: ReactNode;
-  /** Navigation links rendered in the Header. */
+  /** Navigation links rendered in the Header; also used to derive the breadcrumb label. */
   navLinks: NavLink[];
+  /** Current page path (e.g. `Astro.url.pathname`), used to derive the breadcrumb label. */
+  pathname: string;
+  /** Overrides the derived breadcrumb label, e.g. for pages not in the nav. */
+  breadcrumbLabel?: string;
 }
 
-export function LayoutShell({ children, navLinks }: LayoutShellProps) {
+export function LayoutShell({
+  children,
+  navLinks,
+  pathname,
+  breadcrumbLabel,
+}: LayoutShellProps) {
+  const label = breadcrumbLabel ?? getBreadcrumbLabel(pathname, navLinks);
+
   return (
     <div className="flex flex-col min-h-screen">
       <Header navLinks={navLinks} />
-      <main className="flex-1">{children}</main>
+      <main className="flex-1">
+        <Banner />
+        {label && (
+          <div className="page-container pt-6">
+            <PageBreadcrumb items={[{ label }]} />
+          </div>
+        )}
+        {children}
+      </main>
       <Footer />
     </div>
   );
