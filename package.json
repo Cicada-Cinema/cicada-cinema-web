@@ -12,7 +12,7 @@
     "preview": "astro build && wrangler dev",
     "astro": "astro",
     "deploy": "wrangler deploy",
-    "deploy:preview": "wrangler versions upload",
+    "deploy:preview": "wrangler preview",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
