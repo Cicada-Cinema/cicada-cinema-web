@@ -102,9 +102,11 @@ The `/showtimes` page embeds [SimpleTix](https://www.simpletix.com)'s widget to 
 
 The site is deployed through Cloudflare Workers, configured in [`wrangler.jsonc`](wrangler.jsonc). Deployment access requires a Cloudflare account.
 
-To deploy manually as a fallback, build first, because the deploy scripts upload whatever is already in `dist/`:
+To deploy manually as a fallback (both scripts build the site first):
 
 ```sh
-pnpm build && pnpm deploy           # production
-pnpm build && pnpm deploy:preview   # upload a version without making it live
+pnpm run deploy           # production
+pnpm run deploy:preview   # upload a version without making it live
 ```
+
+Use `pnpm run deploy`, not `pnpm deploy`, which is a built-in pnpm command that does something else.
