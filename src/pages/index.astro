@@ -3,13 +3,31 @@ import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { PhotoGrid } from "@/components/PhotoGrid";
 import Layout from "../layouts/Layout.astro";
 import { Button } from "@/components/ui/button";
+import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
 ---
 
 <Layout>
-  <section class="page-container py-16">
-    <h1 class="text-4xl font-bold mb-6">
+  <link
+    slot="head"
+    href="https://embed.prod.simpletix.com/assets/widget/widget.min.css?t=2026.02.18"
+    rel="stylesheet"
+  />
+  <script
+    slot="head"
+    is:inline
+    src="https://embed.prod.simpletix.com/assets/widget/widget.min.js?t=2026.08.14"
+    defer
+  ></script>
+
+  <section class="page-container pt-16 pb-8">
+    <h1 class="text-4xl font-bold mb-8">Now Showing at Cicada Cinema</h1>
+    <SimpleTixMonthlyPinboard />
+  </section>
+
+  <section class="page-container pt-8 pb-16">
+    <h2 class="text-2xl font-semibold mb-4">
       Cicada Cinema is opening a movie theater!
-    </h1>
+    </h2>
     <p>
       {`We're opening a physical, community movie theater on Bloomington's near
       west side. Our fundraising campaign may be over, but you can still donate

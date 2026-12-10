@@ -11,3 +11,11 @@
   <input type="hidden" value="Cal" id="smt_displayStyle" />
   <input type="hidden" value="" id="smt_selectedInternalCategories" />
 </div>
+
+<style is:global>
+  /* Override SimpleTix's 60px top and 50px bottom padding. The ID outranks their class selectors. */
+  #smt_pinBoard .smt-upcoming_events {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+</style>
