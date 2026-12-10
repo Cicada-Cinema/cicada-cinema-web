@@ -50,6 +50,13 @@ const meta = {
   title: "Components/ImageWithText",
   component: ImageWithText,
   tags: ["autodocs"],
+  decorators: [
+    (Story) => (
+      <section className="page-container py-16">
+        <Story />
+      </section>
+    ),
+  ],
   parameters: {
     layout: "fullscreen",
   },

@@ -1,6 +1,9 @@
 /**
  * Server-rendered only: use without a `client:*` directive so Astro emits
  * static HTML and ships no JS for it. Keep it free of hooks and handlers.
+ *
+ * Lays out the grid only. The caller wraps it in a `<section>` that sets the
+ * page bounds and padding.
  */
 import type { ReactNode } from "react";
 
@@ -27,7 +30,7 @@ export function ImageWithText({
   imagePosition = "left",
 }: ImageWithTextProps) {
   return (
-    <section className="page-container grid items-center gap-8 py-16 md:grid-cols-5 md:gap-12">
+    <div className="grid items-center gap-8 md:grid-cols-5 md:gap-12">
       <img
         {...photo}
         loading="lazy"
@@ -41,6 +44,6 @@ export function ImageWithText({
         <h2 className="mb-4 text-2xl font-bold">{heading}</h2>
         <div className="space-y-4 leading-relaxed">{children}</div>
       </div>
-    </section>
+    </div>
   );
 }
