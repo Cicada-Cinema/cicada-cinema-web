@@ -1,6 +1,6 @@
 ---
 import { NewsletterSignup } from "@/components/NewsletterSignup";
-import TwoPhotoGrid from "@/components/TwoPhotoGrid.astro";
+import PhotoGrid from "@/components/PhotoGrid.astro";
 import Layout from "../layouts/Layout.astro";
 import { Button } from "@/components/ui/button";
 ---
@@ -47,19 +47,13 @@ import { Button } from "@/components/ui/button";
     <NewsletterSignup client:load />
   </section>
 
-  <TwoPhotoGrid
+  <PhotoGrid
     photos={[
       {
-        src: "/img/screening-warehouse.webp",
-        alt: "An audience seated in a warehouse venue, facing a screen showing the Cicada Cinema logo",
-        width: 1920,
-        height: 1280,
-      },
-      {
-        src: "/img/screening-barrel-room.webp",
-        alt: "Silhouettes watching the Cicada Cinema logo on a screen beside stacked barrels",
-        width: 1280,
-        height: 960,
+        src: "/img/you-get-more-out-of-life.webp",
+        alt: "A person facing a theater screen that reads: You get more out of life when you go out to a movie",
+        width: 2560,
+        height: 1440,
       },
     ]}
   />
