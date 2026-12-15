@@ -1,15 +1,11 @@
 ---
-import { Banner } from "@/components/Banner";
-import { PageBreadcrumb } from "@/components/PageBreadcrumb";
+import { ImageWithText } from "@/components/ImageWithText";
+import { buttonVariants } from "@/components/ui/button";
 import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title="Get Involved | Cicada Cinema">
-  <Banner />
-  <div class="max-w-3xl mx-auto px-6 pt-6">
-    <PageBreadcrumb items={[{ label: "Get Involved" }]} />
-  </div>
-  <section class="max-w-3xl mx-auto px-6 py-16">
+  <section class="page-container pt-16 pb-8">
     <h1 class="text-4xl font-bold mb-6">Get Involved</h1>
     <p class="mb-4 leading-relaxed">
       Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum
@@ -27,5 +23,51 @@ import Layout from "../layouts/Layout.astro";
       Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.
       Curabitur blandit tempus porttitor.
     </p>
+  </section>
+
+  <section class="page-container space-y-16 pt-8 pb-16">
+    <ImageWithText
+      heading="Sign Up to Volunteer"
+      photo={{
+        src: "/img/screening-warehouse.webp",
+        alt: "An audience seated in a warehouse venue, facing a screen showing the Cicada Cinema logo",
+        width: 1920,
+        height: 1280,
+      }}
+    >
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum
+        auctor, nisl eget ultricies tincidunt, nisl nisl aliquam nisl, eget
+        aliquam nisl nisl eget nisl. Cras venenatis, nisl eget ultricies
+        tincidunt.
+      </p>
+      <a href="#signup" class={buttonVariants({ size: "lg" })}>
+        Sign Up
+      </a>
+    </ImageWithText>
+    <ImageWithText
+      heading="Donate to Cicada Cinema"
+      imagePosition="right"
+      photo={{
+        src: "/img/screening-barrel-room.webp",
+        alt: "Silhouettes watching the Cicada Cinema logo on a screen beside stacked barrels",
+        width: 1280,
+        height: 960,
+      }}
+    >
+      <p>
+        Nulla facilisi. Donec euismod, nisl eget ultricies tincidunt, nisl nisl
+        aliquam nisl, eget aliquam nisl nisl eget nisl. Praesent commodo cursus
+        magna, vel scelerisque nisl consectetur et.
+      </p>
+      <a
+        href="https://www.paypal.com/ncp/payment/J7TM6CWVH59QL"
+        target="_blank"
+        rel="noopener noreferrer"
+        class={buttonVariants({ size: "lg" })}
+      >
+        Donate
+      </a>
+    </ImageWithText>
   </section>
 </Layout>
