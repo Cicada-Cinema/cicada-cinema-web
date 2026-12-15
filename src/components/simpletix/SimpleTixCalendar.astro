@@ -8,3 +8,16 @@
   <div id="smt_CalendarTable"></div>
   <input type="hidden" value="" id="smt_selectedInternalCategories" />
 </div>
+
+<style is:global>
+  /* Override SimpleTix's spacing. The extra class and ID outrank their selectors. */
+  .smt-Calendar.smt-Calendar {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  #smt_CalendarTable .smt-btnprevnext {
+    margin-top: 0;
+  }
+</style>
