@@ -82,6 +82,19 @@ Please add a Storybook story for any new component so it can be reviewed and tes
 
 ---
 
+## End-to-End Tests
+
+[Playwright](https://playwright.dev) tests live in `e2e/` and run against a production build served by `astro preview`. They run in CI on every pull request. To run them locally:
+
+```sh
+pnpm exec playwright install chromium   # first time only
+pnpm test:e2e
+```
+
+Playwright builds the site and starts the preview server itself, or reuses one already running on port 4321. Accessibility checks use [axe-core](https://github.com/dequelabs/axe-core) through [`@axe-core/playwright`](https://www.npmjs.com/package/@axe-core/playwright) and block third-party requests (such as the SimpleTix widget), so they only check this site's own markup. In CI, the HTML report is uploaded as the `playwright-report` artifact.
+
+---
+
 ## Ticketing
 
 The `/showtimes` page embeds [SimpleTix](https://www.simpletix.com)'s widget to list events. The widget's script and stylesheet load from SimpleTix in [`showtimes.astro`](src/pages/showtimes.astro), and the markup it reads lives in `src/components/simpletix/`. Each component there hard-codes Cicada Cinema's SimpleTix application ID, so a change to the ID has to be made in all of them.

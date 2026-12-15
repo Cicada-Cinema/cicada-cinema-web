@@ -21,7 +21,8 @@ export default defineConfig({
         test: {
           name: "unit",
           include: ["**/*.{test,spec}.{ts,tsx}"],
-          exclude: ["node_modules", "dist", ".astro", ".claude"],
+          // e2e/ holds Playwright tests, run with `pnpm test:e2e`.
+          exclude: ["node_modules", "dist", ".astro", ".claude", "e2e"],
         },
       },
       {
