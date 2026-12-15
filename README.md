@@ -43,7 +43,7 @@ pnpm storybook # → http://localhost:6006
 
 ## Environment Variables
 
-Local settings go in `.env`, which is not committed. [`.env.example`](.env.example) lists each variable with an explanation. The site runs without a `.env` file.
+Local settings go in `.env`. [`.env.example`](.env.example) lists each variable with an explanation.
 
 ---
 
