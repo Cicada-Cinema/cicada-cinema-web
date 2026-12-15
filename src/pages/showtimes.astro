@@ -1,5 +1,6 @@
 ---
 import SimpleTixCalendar from "@/components/simpletix/SimpleTixCalendar.astro";
+import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
 import Layout from "../layouts/Layout.astro";
 ---
 
@@ -17,7 +18,13 @@ import Layout from "../layouts/Layout.astro";
   ></script>
   <section class="page-container pt-16">
     <h1 class="text-4xl font-bold mb-8">Screenings Calendar</h1>
-    <SimpleTixCalendar />
+    {/* The month grid is too wide for phones, so they get the pinboard. */}
+    <div class="md:hidden">
+      <SimpleTixMonthlyPinboard />
+    </div>
+    <div class="max-md:hidden">
+      <SimpleTixCalendar />
+    </div>
   </section>
 
   <section class="page-container pb-16 pt-12 space-y-4">
