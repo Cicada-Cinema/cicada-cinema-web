@@ -82,16 +82,6 @@ Please add a Storybook story for any new component so it can be reviewed and tes
 
 ---
 
-## Contributing
-
-1. Branch off `main` for your changes
-2. Open a pull request — Chromatic will automatically post a visual diff for any component changes
-3. Keep PRs focused and scoped to one concern
-
-If you need Cloudflare deployment access or have questions about the project, reach out to the project lead.
-
----
-
 ## Ticketing
 
 The `/showtimes` page embeds [SimpleTix](https://www.simpletix.com)'s widget to list events. The widget's script and stylesheet load from SimpleTix in [`showtimes.astro`](src/pages/showtimes.astro), and the markup it reads lives in `src/components/simpletix/`. Each component there hard-codes Cicada Cinema's SimpleTix application ID, so a change to the ID has to be made in all of them.
