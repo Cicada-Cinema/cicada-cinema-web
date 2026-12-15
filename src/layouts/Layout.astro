@@ -7,21 +7,20 @@ import type { NavLink } from "@/types/nav";
 
 interface Props {
   title?: string;
+  /** Overrides the breadcrumb label derived from the URL. */
+  breadcrumbLabel?: string;
 }
 
-const { title = "Cicada Cinema" } = Astro.props;
+const { title = "Cicada Cinema", breadcrumbLabel } = Astro.props;
 
 const defaultNavLinks: NavLink[] = [
   { href: "/showtimes", label: "Showtimes" },
   { href: "/archive", label: "Archive" },
-  { href: "/newsletter", label: "Newsletter" },
   {
     label: "About Us",
     children: [
       { href: "/mission", label: "Our Mission" },
       { href: "/get-involved", label: "Get Involved" },
-      { href: "/membership", label: "Membership" },
-      { href: "/rental", label: "Rental" },
       { href: "/contact", label: "Contact Us" },
     ],
   },
@@ -45,7 +44,12 @@ const navLinks = PAGE_ARCHIVE_ENABLED
     <slot name="head" />
   </head>
   <body>
-    <LayoutShell client:load navLinks={navLinks}>
+    <LayoutShell
+      client:load
+      navLinks={navLinks}
+      pathname={Astro.url.pathname}
+      breadcrumbLabel={breadcrumbLabel}
+    >
       <slot />
     </LayoutShell>
   </body>
