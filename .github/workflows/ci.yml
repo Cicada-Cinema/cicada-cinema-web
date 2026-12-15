@@ -50,7 +50,7 @@ jobs:
           node-version-file: package.json
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm astro:check
+      - run: pnpm typecheck
 
   test:
     name: Test
