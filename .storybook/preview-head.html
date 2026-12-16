@@ -10,10 +10,35 @@ Without the following storybook can't load our custom fonts for cicada.
     font-family: "Florensans";
     src: url("/fonts/florensans/Florensans-Regular.woff2");
   }
+  @font-face {
+    font-family: "Gillius ADF";
+    font-weight: 400;
+    font-style: normal;
+    src: url("/fonts/gillius-adf/GilliusADF-Regular.woff2");
+  }
+  @font-face {
+    font-family: "Gillius ADF";
+    font-weight: 400;
+    font-style: italic;
+    src: url("/fonts/gillius-adf/GilliusADF-Italic.woff2");
+  }
+  @font-face {
+    font-family: "Gillius ADF";
+    font-weight: 700;
+    font-style: normal;
+    src: url("/fonts/gillius-adf/GilliusADF-Bold.woff2");
+  }
+  @font-face {
+    font-family: "Gillius ADF";
+    font-weight: 700;
+    font-style: italic;
+    src: url("/fonts/gillius-adf/GilliusADF-BoldItalic.woff2");
+  }
 
   /* Setting the css variables for our fonts these correspond to whats being used in our global.css file. */
   :root {
     --font-reuben: "Reuben", sans-serif;
     --font-florensans: "Florensans", sans-serif;
+    --font-gillius: "Gillius ADF", sans-serif;
   }
 </style>

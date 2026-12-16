@@ -51,5 +51,35 @@ export default defineConfig({
         ],
       },
     },
+    {
+      provider: fontProviders.local(),
+      name: "Gillius ADF",
+      cssVariable: "--font-gillius",
+      fallbacks: ["Gill Sans", "Gill Sans MT", "Calibri", "sans-serif"],
+      options: {
+        variants: [
+          {
+            weight: 400,
+            style: "normal",
+            src: ["./src/assets/fonts/gillius-adf/GilliusADF-Regular.woff2"],
+          },
+          {
+            weight: 400,
+            style: "italic",
+            src: ["./src/assets/fonts/gillius-adf/GilliusADF-Italic.woff2"],
+          },
+          {
+            weight: 700,
+            style: "normal",
+            src: ["./src/assets/fonts/gillius-adf/GilliusADF-Bold.woff2"],
+          },
+          {
+            weight: 700,
+            style: "italic",
+            src: ["./src/assets/fonts/gillius-adf/GilliusADF-BoldItalic.woff2"],
+          },
+        ],
+      },
+    },
   ],
 });
