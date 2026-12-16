@@ -26,7 +26,7 @@ etc.) — read those instead of copying them here, so this file can't go stale.
 - Florensans is the heading font: `h1`–`h6` get it from `src/global.css`, other
   elements use `font-heading`. It is all-caps with only a Regular weight: don't
   add `uppercase` or bold weights. Reuben is still registered but unused.
-- Body text uses Gill Sans from the visitor's system (it's commercial, so it
-  isn't bundled); `--font-sans` in `src/global.css` holds the fallback stack.
+- Body text is Gill Sans MT Std, self-hosted in `src/assets/fonts/gill-sans/`
+  with weights 300, 400, 500, 700 and 900 (no 600 or 800), each with an italic.
 - `PAGE_ARCHIVE_ENABLED` (defined in `astro.config.mjs`) hides `/archive` and its
   nav link when false.
