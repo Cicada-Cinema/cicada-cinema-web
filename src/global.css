@@ -128,6 +128,15 @@
   html {
     @apply font-sans;
   }
+  /* Page headings keep Florensans; elements with a font-* class override this. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-florensans);
+  }
   /* Inline links in body copy. Nav/button links are styled per-component. */
   :where(p) a {
     @apply text-primary underline underline-offset-4 hover:opacity-80;

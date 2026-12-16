@@ -39,5 +39,17 @@ export default defineConfig({
         ],
       },
     },
+    {
+      provider: fontProviders.local(),
+      name: "Florensans",
+      cssVariable: "--font-florensans",
+      options: {
+        variants: [
+          {
+            src: ["./src/assets/fonts/florensans/Florensans-Regular.woff2"],
+          },
+        ],
+      },
+    },
   ],
 });
