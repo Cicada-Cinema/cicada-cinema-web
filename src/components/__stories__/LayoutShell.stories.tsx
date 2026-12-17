@@ -70,7 +70,7 @@ export const WithBannerAndPageLayout: Story = {
     <LayoutShell {...args}>
       <div className="m-8">
         <section className="space-y-4">
-          <h2 className="text-2xl font-semibold">Now Showing</h2>
+          <h2 className="text-2xl">Now Showing</h2>
           <p className="text-gray-400 leading-relaxed">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
@@ -85,7 +85,7 @@ export const WithBannerAndPageLayout: Story = {
           </p>
         </section>
         <section className="space-y-4">
-          <h2 className="text-2xl font-semibold">Upcoming Events</h2>
+          <h2 className="text-2xl">Upcoming Events</h2>
           <p className="text-gray-400 leading-relaxed">
             Pellentesque habitant morbi tristique senectus et netus et malesuada
             fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae,
