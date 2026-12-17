@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-heading: var(--font-reuben);
+  --font-heading: var(--font-florensans);
   --font-sans:
     "Gill Sans", "Gill Sans MT", "Gill Sans Nova", Calibri, "Trebuchet MS",
     sans-serif;
@@ -128,14 +128,14 @@
   html {
     @apply font-sans;
   }
-  /* Page headings use Reuben; elements with a font-* class override this. */
+  /* Page headings use the heading font; elements with a font-* class override this. */
   h1,
   h2,
   h3,
   h4,
   h5,
   h6 {
-    font-family: var(--font-reuben);
+    font-family: var(--font-florensans);
   }
   /* Inline links in body copy. Nav/button links are styled per-component. */
   :where(p) a {
