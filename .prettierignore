@@ -5,3 +5,5 @@ dist/
 pnpm-lock.yaml
 README.md
 *.mdx
+test-results/
+playwright-report/
