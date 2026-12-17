@@ -23,10 +23,10 @@ etc.) — read those instead of copying them here, so this file can't go stale.
 
 ## Gotchas
 
-- Reuben (`font-heading`, used for card and sheet titles) and Florensans (page
-  `h1`–`h6`, set in `src/global.css`) are all-caps fonts with only a Regular
-  weight: don't add `uppercase` or bold weights to them. Reuben is missing
-  `; – — … % € ° ® ™ ©`, which render in a fallback font.
+- Reuben is the heading font: `h1`–`h6` get it from `src/global.css`, other
+  elements use `font-heading`. It is all-caps with only a Regular weight: don't
+  add `uppercase` or bold weights. It is missing `; – — … % € ° ® ™ ©`, which
+  render in a fallback font.
 - Body text uses Gill Sans from the visitor's system (it's commercial, so it
   isn't bundled); `--font-sans` in `src/global.css` holds the fallback stack.
 - `PAGE_ARCHIVE_ENABLED` (defined in `astro.config.mjs`) hides `/archive` and its
