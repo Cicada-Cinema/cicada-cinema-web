@@ -51,9 +51,7 @@ export function NewsletterSignup({
   return (
     <div className="max-w-3xl mx-auto px-6 py-16 flex justify-center bg-black">
       <div>
-        <h2 className="text-2xl font-semibold text-white">
-          Subscribe to our email list
-        </h2>
+        <h2 className="text-2xl text-white">Subscribe to our email list</h2>
         <p className="mb-4 leading-relaxed text-white/70">
           Stay up to date on upcoming films and events!
         </p>
