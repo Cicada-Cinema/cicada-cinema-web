@@ -53,7 +53,9 @@ export function Header({ logoSrc, navLinks }: HeaderProps) {
                               href={child.href}
                               className="flex flex-col"
                             >
-                              <span className="font-medium">{child.label}</span>
+                              <span className="font-heading">
+                                {child.label}
+                              </span>
                               {child.description && (
                                 <span className="text-xs text-muted-foreground">
                                   {child.description}
@@ -76,7 +78,7 @@ export function Header({ logoSrc, navLinks }: HeaderProps) {
           href="https://www.paypal.com/ncp/payment/J7TM6CWVH59QL"
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-[#767676] text-white rounded-lg px-4 py-2.5 text-lg hover:bg-[#767676]/80"
+          className="font-heading bg-[#767676] text-white rounded-lg px-4 py-2.5 text-lg hover:bg-[#767676]/80"
         >
           Donate
         </a>
@@ -93,7 +95,7 @@ export function Header({ logoSrc, navLinks }: HeaderProps) {
           side="right"
           className="bg-black text-white border-white/10 w-3/4 flex flex-col gap-6 p-6"
         >
-          <nav className="flex flex-col gap-4 mt-10">
+          <nav className="flex flex-col gap-4 mt-10 font-heading">
             {navLinks.map(({ href, label, children }) =>
               children ? (
                 <Collapsible.Root key={label}>
@@ -112,7 +114,7 @@ export function Header({ logoSrc, navLinks }: HeaderProps) {
                         onClick={() => setMobileOpen(false)}
                         className="flex flex-col"
                       >
-                        <span className="font-medium">{child.label}</span>
+                        <span className="font-heading">{child.label}</span>
                         {child.description && (
                           <span className="text-xs text-white/60">
                             {child.description}
@@ -139,7 +141,7 @@ export function Header({ logoSrc, navLinks }: HeaderProps) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMobileOpen(false)}
-            className="mt-auto bg-[#767676] text-white rounded-lg px-4 py-2.5 text-lg text-center hover:bg-[#767676]/80"
+            className="mt-auto font-heading bg-[#767676] text-white rounded-lg px-4 py-2.5 text-lg text-center hover:bg-[#767676]/80"
           >
             Donate
           </a>
