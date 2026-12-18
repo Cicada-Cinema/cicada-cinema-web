@@ -41,7 +41,7 @@ export function ImageWithText({
         )}
       />
       <div className="md:col-span-3">
-        <h2 className="mb-4 text-2xl font-bold">{heading}</h2>
+        <h2 className="mb-4 text-2xl">{heading}</h2>
         <div className="space-y-4 leading-relaxed">{children}</div>
       </div>
     </div>

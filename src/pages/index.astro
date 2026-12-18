@@ -2,8 +2,9 @@
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { PhotoGrid } from "@/components/PhotoGrid";
 import Layout from "../layouts/Layout.astro";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
+import { cn } from "@/lib/utils";
 ---
 
 <Layout>
@@ -20,14 +21,12 @@ import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPin
   ></script>
 
   <section class="page-container pt-16 pb-8">
-    <h1 class="text-4xl font-bold mb-8">Now Showing at Cicada Cinema</h1>
+    <h1 class="text-4xl mb-8">Now Showing at Cicada Cinema</h1>
     <SimpleTixMonthlyPinboard />
   </section>
 
   <section class="page-container pt-8 pb-16">
-    <h2 class="text-2xl font-semibold mb-4">
-      Cicada Cinema is opening a movie theater!
-    </h2>
+    <h2 class="text-2xl mb-4">Cicada Cinema is opening a movie theater!</h2>
     <p>
       {`We're opening a physical, community movie theater on Bloomington's near
       west side. Our fundraising campaign may be over, but you can still donate
@@ -51,14 +50,15 @@ import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPin
       {` (@cicada_cinema).`}
     </p>
 
-    <Button variant="default" size="lg" className="mt-6 flex mx-auto w-fit">
-      <a
-        href="https://www.patronicity.com/project/cicada_cinema__bloomingtons_new_movie_theater"
-        class="text-white no-underline"
-      >
-        Learn more about the campaign
-      </a>
-    </Button>
+    <a
+      href="https://www.patronicity.com/project/cicada_cinema__bloomingtons_new_movie_theater"
+      class={cn(
+        buttonVariants({ size: "lg" }),
+        "mt-6 flex mx-auto w-fit rounded-none bg-black hover:bg-black/80 text-white no-underline",
+      )}
+    >
+      Learn more about the campaign
+    </a>
   </section>
 
   <section class="bg-black">
@@ -77,7 +77,7 @@ import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPin
   />
 
   <section class="page-container py-16 space-y-4">
-    <h2 class="text-2xl font-semibold">Unique movie-going experiences</h2>
+    <h2 class="text-2xl">Unique movie-going experiences</h2>
     <p class="mb-4 leading-relaxed">
       Cicada Cinema is a nonprofit movie theater in Bloomington, IN. Our mission
       is to provide high-quality screenings of underrepresented cinema - the
