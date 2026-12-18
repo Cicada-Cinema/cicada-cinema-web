@@ -2,8 +2,9 @@
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { PhotoGrid } from "@/components/PhotoGrid";
 import Layout from "../layouts/Layout.astro";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
+import { cn } from "@/lib/utils";
 ---
 
 <Layout>
@@ -49,14 +50,15 @@ import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPin
       {` (@cicada_cinema).`}
     </p>
 
-    <Button variant="default" size="lg" className="mt-6 flex mx-auto w-fit">
-      <a
-        href="https://www.patronicity.com/project/cicada_cinema__bloomingtons_new_movie_theater"
-        class="text-white no-underline"
-      >
-        Learn more about the campaign
-      </a>
-    </Button>
+    <a
+      href="https://www.patronicity.com/project/cicada_cinema__bloomingtons_new_movie_theater"
+      class={cn(
+        buttonVariants({ size: "lg" }),
+        "mt-6 flex mx-auto w-fit text-white no-underline",
+      )}
+    >
+      Learn more about the campaign
+    </a>
   </section>
 
   <section class="bg-black">
