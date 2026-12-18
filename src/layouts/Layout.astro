@@ -7,11 +7,49 @@ import type { NavLink } from "@/types/nav";
 
 interface Props {
   title?: string;
+  /** Meta and social-card description, about 150 characters. */
+  description?: string;
+  /** Social-card image, a path under `public/`; 1200×630 works everywhere. */
+  image?: string;
+  /** Alt text for `image`. */
+  imageAlt?: string;
+  /** Keeps the page out of search results, e.g. the 404 page. */
+  noindex?: boolean;
   /** Overrides the breadcrumb label derived from the URL. */
   breadcrumbLabel?: string;
 }
 
-const { title = "Cicada Cinema", breadcrumbLabel } = Astro.props;
+const SITE_NAME = "Cicada Cinema";
+
+const {
+  title = "Cicada Cinema · Nonprofit movie theater in Bloomington, IN",
+  description = "Cicada Cinema is a volunteer-run nonprofit movie theater in Bloomington, Indiana, screening the old, the new and the locally created.",
+  image = "/og-default.jpg",
+  imageAlt = "The Cicada Cinema logo over a painted theater curtain",
+  noindex = false,
+  breadcrumbLabel,
+} = Astro.props;
+
+// `site` is set in astro.config.mjs. Pages are served with a trailing slash
+// (/showtimes redirects to /showtimes/), so canonicals use that form, matching
+// the sitemap.
+const canonicalPath = Astro.url.pathname.endsWith("/")
+  ? Astro.url.pathname
+  : `${Astro.url.pathname}/`;
+const canonicalUrl = new URL(canonicalPath, Astro.site);
+const imageUrl = new URL(image, Astro.site);
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: SITE_NAME,
+  url: new URL("/", Astro.site).href,
+  logo: new URL("/favicon-160.png", Astro.site).href,
+  sameAs: [
+    "https://instagram.com/cicada_cinema",
+    "https://letterboxd.com/cicada_cinema",
+  ],
+};
 
 const defaultNavLinks: NavLink[] = [
   { href: "/showtimes", label: "Showtimes" },
@@ -39,9 +77,29 @@ const navLinks = PAGE_ARCHIVE_ENABLED
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
     <link rel="icon" type="image/png" sizes="160x160" href="/favicon-160.png" />
     <link rel="apple-touch-icon" href="/favicon-160.png" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#000000" />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && <link rel="canonical" href={canonicalUrl} />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script
+      type="application/ld+json"
+      is:inline
+      set:html={JSON.stringify(organizationJsonLd)}
+    />
     <slot name="head" />
   </head>
   <body>
