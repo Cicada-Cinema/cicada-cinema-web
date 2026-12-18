@@ -1,9 +1,24 @@
 ---
+import { buttonVariants } from "@/components/ui/button";
 import Layout from "../layouts/Layout.astro";
+
+const contactFormUrl = "https://forms.gle/c21NQsyWqSdpcrHf7";
 ---
 
 <Layout title="Contact Us | Cicada Cinema">
   <section class="page-container py-16">
     <h1 class="text-4xl mb-6">Send us a message!</h1>
+    <p class="mb-6 leading-relaxed">
+      Have a question, idea or just want to say hello? Fill out our contact form
+      and someone from our team will get back to you.
+    </p>
+    <a
+      href={contactFormUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class={buttonVariants({ size: "lg" })}
+    >
+      Open Contact Form
+    </a>
   </section>
 </Layout>
