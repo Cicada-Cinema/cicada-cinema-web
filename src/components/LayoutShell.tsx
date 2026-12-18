@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Header } from "./Header";
-import { Footer } from "./Footer";
+import { Footer, type FooterLink } from "./Footer";
 import { Banner } from "./Banner";
 import { PageBreadcrumb } from "./PageBreadcrumb";
 import { getBreadcrumbLabel } from "@/lib/breadcrumb";
@@ -12,6 +12,8 @@ interface LayoutShellProps {
   children?: ReactNode;
   /** Navigation links rendered in the Header; also used to derive the breadcrumb label. */
   navLinks: NavLink[];
+  /** Text links rendered in the Footer. Omit to use the Footer's defaults. */
+  footerLinks?: FooterLink[];
   /** Current page path (e.g. `Astro.url.pathname`), used to derive the breadcrumb label. */
   pathname: string;
   /** Overrides the derived breadcrumb label, e.g. for pages not in the nav. */
@@ -21,6 +23,7 @@ interface LayoutShellProps {
 export function LayoutShell({
   children,
   navLinks,
+  footerLinks,
   pathname,
   breadcrumbLabel,
 }: LayoutShellProps) {
@@ -38,7 +41,7 @@ export function LayoutShell({
         )}
         {children}
       </main>
-      <Footer />
+      <Footer links={footerLinks} />
     </div>
   );
 }

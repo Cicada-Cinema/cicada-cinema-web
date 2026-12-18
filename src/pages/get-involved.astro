@@ -1,7 +1,14 @@
 ---
+export const prerender = false;
+
+import { PAGE_GET_INVOLVED_ENABLED } from "astro:env/server";
 import { ImageWithText } from "@/components/ImageWithText";
 import { buttonVariants } from "@/components/ui/button";
 import Layout from "../layouts/Layout.astro";
+
+if (!PAGE_GET_INVOLVED_ENABLED) {
+  return new Response(null, { status: 404 });
+}
 ---
 
 <Layout title="Get Involved | Cicada Cinema">

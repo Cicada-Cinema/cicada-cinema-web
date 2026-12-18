@@ -26,5 +26,8 @@ etc.) — read those instead of copying them here, so this file can't go stale.
 - Reuben (headings) and Florensans (body) are all-caps fonts with only a
   Regular weight: don't add `uppercase` or bold weights. Reuben is missing
   `; – — … % € ° ® ™ ©`, which render in a fallback font.
-- `PAGE_ARCHIVE_ENABLED` (defined in `astro.config.mjs`) hides `/archive` and its
-  nav link when false.
+- Feature flags are `envField`s in `astro.config.mjs` (`PAGE_ARCHIVE_ENABLED`,
+  `PAGE_GET_INVOLVED_ENABLED`, `PAGE_CONTACT_ENABLED`,
+  `SECTION_BEFORE_YOU_GO_ENABLED`). When false they hide the page or section and
+  its nav and footer links. A gated page must set `prerender = false` so it can
+  return a 404.

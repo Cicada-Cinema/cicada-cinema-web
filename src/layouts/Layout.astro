@@ -2,7 +2,13 @@
 import "../global.css";
 import { LayoutShell } from "../components/LayoutShell";
 import { Font } from "astro:assets";
-import { PAGE_ARCHIVE_ENABLED } from "astro:env/server";
+import {
+  PAGE_ARCHIVE_ENABLED,
+  PAGE_CONTACT_ENABLED,
+  PAGE_GET_INVOLVED_ENABLED,
+} from "astro:env/server";
+import type { FooterLink } from "@/components/Footer";
+import { filterNavLinks } from "@/lib/nav";
 import type { NavLink } from "@/types/nav";
 
 interface Props {
@@ -26,9 +32,23 @@ const defaultNavLinks: NavLink[] = [
   },
 ];
 
-const navLinks = PAGE_ARCHIVE_ENABLED
-  ? defaultNavLinks
-  : defaultNavLinks.filter((link) => link.href !== "/archive");
+const defaultFooterLinks: FooterLink[] = [
+  { href: "/contact", label: "Contact Us" },
+];
+
+/** Paths of pages whose feature flag is off. */
+const hiddenHrefs = new Set(
+  [
+    !PAGE_ARCHIVE_ENABLED && "/archive",
+    !PAGE_GET_INVOLVED_ENABLED && "/get-involved",
+    !PAGE_CONTACT_ENABLED && "/contact",
+  ].filter((href) => typeof href === "string"),
+);
+
+const navLinks = filterNavLinks(defaultNavLinks, hiddenHrefs);
+const footerLinks = defaultFooterLinks.filter(
+  (link) => !hiddenHrefs.has(link.href),
+);
 ---
 
 <html lang="en">
@@ -47,6 +67,7 @@ const navLinks = PAGE_ARCHIVE_ENABLED
     <LayoutShell
       client:load
       navLinks={navLinks}
+      footerLinks={footerLinks}
       pathname={Astro.url.pathname}
       breadcrumbLabel={breadcrumbLabel}
     >

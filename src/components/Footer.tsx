@@ -2,7 +2,7 @@ import { InstagramIcon } from "./icons/InstagramIcon";
 import { LetterboxdIcon } from "./icons/LetterboxdIcon";
 
 /** A single text link rendered in the footer nav. */
-interface FooterLink {
+export interface FooterLink {
   /** URL the link points to. */
   href: string;
   /** Display text for the link. */
@@ -29,17 +29,19 @@ export function Footer({
   return (
     <footer className="bg-black flex flex-col items-center justify-center gap-4 px-6 py-6 md:h-25 md:flex-row md:justify-end md:gap-7.5 md:px-12.5 md:py-0">
       <div className="flex flex-col items-center gap-4 md:flex-row md:gap-7.5">
-        <nav className="flex flex-wrap items-center justify-center gap-6">
-          {links.map(({ href, label }) => (
-            <a
-              key={href}
-              href={href}
-              className="text-white text-[16px] uppercase tracking-widest whitespace-nowrap hover:text-gray-300 transition-colors duration-200"
-            >
-              {label}
-            </a>
-          ))}
-        </nav>
+        {links.length > 0 && (
+          <nav className="flex flex-wrap items-center justify-center gap-6">
+            {links.map(({ href, label }) => (
+              <a
+                key={href}
+                href={href}
+                className="text-white text-[16px] uppercase tracking-widest whitespace-nowrap hover:text-gray-300 transition-colors duration-200"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        )}
         <div className="flex items-center gap-6">
           <a
             href={letterboxdUrl}

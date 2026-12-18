@@ -18,6 +18,21 @@ export default defineConfig({
         access: "public",
         default: false,
       }),
+      PAGE_GET_INVOLVED_ENABLED: envField.boolean({
+        context: "server",
+        access: "public",
+        default: false,
+      }),
+      PAGE_CONTACT_ENABLED: envField.boolean({
+        context: "server",
+        access: "public",
+        default: false,
+      }),
+      SECTION_BEFORE_YOU_GO_ENABLED: envField.boolean({
+        context: "server",
+        access: "public",
+        default: false,
+      }),
     },
   },
   vite: {
