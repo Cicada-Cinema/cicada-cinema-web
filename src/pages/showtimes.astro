@@ -17,7 +17,13 @@ import { SECTION_BEFORE_YOU_GO_ENABLED } from "astro:env/server";
     src="https://embed.prod.simpletix.com/assets/widget/widget.min.js?t=2026.08.14"
     defer
   ></script>
-  <section class="page-container pt-16">
+  <section
+    class:list={[
+      "page-container pt-16",
+      // The Before You Go section adds its own bottom spacing when it's shown.
+      { "pb-16": !SECTION_BEFORE_YOU_GO_ENABLED },
+    ]}
+  >
     <h1 class="text-4xl font-bold mb-8">Screenings Calendar</h1>
     {/* The month grid is too wide for phones, so they get the pinboard. */}
     <div class="md:hidden">
