@@ -34,7 +34,7 @@ export function Footer({
             <a
               key={href}
               href={href}
-              className="text-white text-[16px] uppercase tracking-widest whitespace-nowrap hover:text-gray-300 transition-colors duration-200"
+              className="font-heading text-white text-[16px] tracking-widest whitespace-nowrap hover:text-gray-300 transition-colors duration-200"
             >
               {label}
             </a>

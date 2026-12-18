@@ -62,7 +62,7 @@ function NavigationMenuItem({
 }
 
 const navigationMenuTriggerStyle = cva(
-  "group/navigation-menu-trigger inline-flex h-9 w-max items-center justify-center rounded-3xl px-4.5 py-2.5 text-sm transition-all outline-none hover:underline focus:underline focus-visible:ring-3 focus-visible:ring-ring/30 focus-visible:outline-1 disabled:pointer-events-none disabled:opacity-50 data-popup-open:underline data-open:underline",
+  "group/navigation-menu-trigger font-heading inline-flex h-9 w-max items-center justify-center rounded-3xl px-4.5 py-2.5 text-sm transition-all outline-none hover:underline focus:underline focus-visible:ring-3 focus-visible:ring-ring/30 focus-visible:outline-1 disabled:pointer-events-none disabled:opacity-50 data-popup-open:underline data-open:underline",
 );
 
 /** Button that opens the associated NavigationMenuContent dropdown. */
@@ -141,7 +141,7 @@ function NavigationMenuLink({
     <NavigationMenuPrimitive.Link
       data-slot="navigation-menu-link"
       className={cn(
-        "flex items-center gap-1.5 rounded-3xl p-3 text-sm transition-all outline-none hover:underline focus:underline focus-visible:ring-3 focus-visible:ring-ring/30 focus-visible:outline-1 in-data-[slot=navigation-menu-content]:rounded-2xl data-[active=true]:underline [&_svg:not([class*='size-'])]:size-4",
+        "flex items-center gap-1.5 rounded-3xl p-3 font-heading text-sm transition-all outline-none hover:underline focus:underline focus-visible:ring-3 focus-visible:ring-ring/30 focus-visible:outline-1 in-data-[slot=navigation-menu-content]:rounded-2xl data-[active=true]:underline [&_svg:not([class*='size-'])]:size-4",
         className,
       )}
       {...props}
