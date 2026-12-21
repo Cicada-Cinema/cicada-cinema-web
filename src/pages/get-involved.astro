@@ -2,6 +2,9 @@
 import { ImageWithText } from "@/components/ImageWithText";
 import { buttonVariants } from "@/components/ui/button";
 import Layout from "../layouts/Layout.astro";
+
+const volunteerFormUrl =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdA6Ji0U0f3gBDSHrBVGhQcAEgKb_OJgitKKRCdPJpW0PybiA/viewform";
 ---
 
 <Layout title="Get Involved | Cicada Cinema">
@@ -41,7 +44,12 @@ import Layout from "../layouts/Layout.astro";
         aliquam nisl nisl eget nisl. Cras venenatis, nisl eget ultricies
         tincidunt.
       </p>
-      <a href="#signup" class={buttonVariants({ size: "lg" })}>
+      <a
+        href={volunteerFormUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={buttonVariants({ size: "lg" })}
+      >
         Sign Up
       </a>
     </ImageWithText>
