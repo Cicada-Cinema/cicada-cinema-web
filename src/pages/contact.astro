@@ -1,5 +1,8 @@
 ---
+import { buttonVariants } from "@/components/ui/button";
 import Layout from "../layouts/Layout.astro";
+
+const contactFormUrl = "https://forms.gle/c21NQsyWqSdpcrHf7";
 ---
 
 <Layout
@@ -8,5 +11,18 @@ import Layout from "../layouts/Layout.astro";
 >
   <section class="page-container py-16">
     <h1 class="text-4xl mb-6">Send us a message!</h1>
+    <p class="mb-6 leading-relaxed">
+      Interested in partnering with us, want to rent the space, or just have a
+      question? We'd love to hear from you! Please fill out our contact form and
+      we'll get back to you as soon as possible.
+    </p>
+    <a
+      href={contactFormUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class={buttonVariants({ size: "lg" })}
+    >
+      Fill Out Contact Form
+    </a>
   </section>
 </Layout>
