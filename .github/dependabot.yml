@@ -24,6 +24,16 @@ updates:
           - 'major'
           - 'minor'
           - 'patch'
+      # Vitest packages peer-depend on each other's exact version, so they must
+      # move together, majors included.
+      vitest:
+        patterns:
+          - 'vitest'
+          - '@vitest/*'
+        update-types:
+          - 'major'
+          - 'minor'
+          - 'patch'
       node-types:
         patterns:
           - '@types/node'
