@@ -16,6 +16,8 @@ interface LayoutShellProps {
   pathname: string;
   /** Overrides the derived breadcrumb label, e.g. for pages not in the nav. */
   breadcrumbLabel?: string;
+  /** Whether to display the banner image. */
+  displayBannerImage?: boolean;
 }
 
 export function LayoutShell({
@@ -23,6 +25,7 @@ export function LayoutShell({
   navLinks,
   pathname,
   breadcrumbLabel,
+  displayBannerImage,
 }: LayoutShellProps) {
   const label = breadcrumbLabel ?? getBreadcrumbLabel(pathname, navLinks);
 
@@ -30,7 +33,7 @@ export function LayoutShell({
     <div className="flex flex-col min-h-screen">
       <Header navLinks={navLinks} />
       <main className="flex-1">
-        <Banner />
+        {displayBannerImage && <Banner />}
         {label && (
           <div className="page-container pt-6">
             <PageBreadcrumb items={[{ label }]} />

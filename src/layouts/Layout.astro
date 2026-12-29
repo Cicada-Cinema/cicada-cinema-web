@@ -9,9 +9,15 @@ interface Props {
   title?: string;
   /** Overrides the breadcrumb label derived from the URL. */
   breadcrumbLabel?: string;
+  /** Whether to display the banner image. */
+  displayBannerImage?: boolean;
 }
 
-const { title = "Cicada Cinema", breadcrumbLabel } = Astro.props;
+const {
+  title = "Cicada Cinema",
+  breadcrumbLabel,
+  displayBannerImage,
+} = Astro.props;
 
 const defaultNavLinks: NavLink[] = [
   { href: "/showtimes", label: "Showtimes" },
@@ -50,6 +56,7 @@ const navLinks = PAGE_ARCHIVE_ENABLED
       navLinks={navLinks}
       pathname={Astro.url.pathname}
       breadcrumbLabel={breadcrumbLabel}
+      displayBannerImage={displayBannerImage}
     >
       <slot />
     </LayoutShell>
