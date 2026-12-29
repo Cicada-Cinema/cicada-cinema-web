@@ -6,12 +6,12 @@ const contactFormUrl = "https://forms.gle/c21NQsyWqSdpcrHf7";
 ---
 
 <Layout title="Contact Us | Cicada Cinema">
-  <section class="page-container py-16">
-    <h1 class="text-4xl mb-6">Send us a message!</h1>
+  <section class="page-container pt-16 pb-4">
+    <h1 class="text-4xl mb-6">Get In Touch!</h1>
     <p class="mb-6 leading-relaxed">
-      Interested in partnering with us, want to rent the space, or just have a
-      question? We'd love to hear from you! Please fill out our contact form and
-      we'll get back to you as soon as possible.
+      Interested in partnering with us or want to rent the space? Please fill
+      out our Rental & Partnership Request form and we'll get back to you as
+      soon as possible.
     </p>
     <a
       href={contactFormUrl}
@@ -19,7 +19,18 @@ const contactFormUrl = "https://forms.gle/c21NQsyWqSdpcrHf7";
       rel="noopener noreferrer"
       class={buttonVariants({ size: "lg" })}
     >
-      Fill Out Contact Form
+      Let’s Collaborate
     </a>
+  </section>
+  <section class="page-container py-4">
+    <p class="mb-6 leading-relaxed">
+      If you have other questions, feel free to reach out at
+      <a
+        href="mailto:contact@cicadacinema.com"
+        class={buttonVariants({ variant: "link" })}
+      >
+        contact@cicadacinema.com
+      </a>
+    </p>
   </section>
 </Layout>
