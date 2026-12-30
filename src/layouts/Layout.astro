@@ -48,6 +48,14 @@ const organizationJsonLd = {
   name: SITE_NAME,
   url: new URL("/", Astro.site).href,
   logo: new URL("/favicon-160.png", Astro.site).href,
+  // As written on /before-you-go; the city and state are from /mission.
+  // No ZIP code yet, because the site doesn't state one.
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "615 N Fairview, Suite 1",
+    addressLocality: "Bloomington",
+    addressRegion: "IN",
+  },
   sameAs: [
     "https://instagram.com/cicada_cinema",
     "https://letterboxd.com/cicada_cinema",
