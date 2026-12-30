@@ -10,6 +10,6 @@ export default defineConfig([
   ...storybook.configs["flat/recommended"],
   ...eslintPluginAstro.configs["flat/recommended"],
   {
-    ignores: ["dist/", ".astro/", ".claude/"],
+    ignores: ["dist/", ".astro/", ".claude/", ".cloudflare/"],
   },
 ]);
