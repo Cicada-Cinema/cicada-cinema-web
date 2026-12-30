@@ -43,7 +43,8 @@ export function PageBreadcrumb({
             aria-label="Home"
             className="text-primary"
           >
-            <HouseIcon className="size-[30px]" />
+            {/* Gill Sans sits high in its line box; lift the icon to the caps' center. */}
+            <HouseIcon className="size-[30px] -translate-y-[0.15em]" />
           </BreadcrumbLink>
         </BreadcrumbItem>
         {items.map((item) => (
