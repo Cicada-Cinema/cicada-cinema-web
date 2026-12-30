@@ -17,6 +17,8 @@ interface Props {
   noindex?: boolean;
   /** Overrides the breadcrumb label derived from the URL. */
   breadcrumbLabel?: string;
+  /** Whether to display the banner image. */
+  displayBannerImage?: boolean;
 }
 
 const SITE_NAME = "Cicada Cinema";
@@ -28,6 +30,7 @@ const {
   imageAlt = "The Cicada Cinema logo over a painted theater curtain",
   noindex = false,
   breadcrumbLabel,
+  displayBannerImage,
 } = Astro.props;
 
 // `site` is set in astro.config.mjs. Pages are served with a trailing slash
@@ -58,6 +61,7 @@ const defaultNavLinks: NavLink[] = [
     label: "About Us",
     children: [
       { href: "/mission", label: "Our Mission" },
+      { href: "/before-you-go", label: "Before you go" },
       { href: "/get-involved", label: "Get Involved" },
       { href: "/contact", label: "Contact Us" },
     ],
@@ -115,6 +119,7 @@ const navLinks = PAGE_ARCHIVE_ENABLED
       navLinks={navLinks}
       pathname={Astro.url.pathname}
       breadcrumbLabel={breadcrumbLabel}
+      displayBannerImage={displayBannerImage}
     >
       <slot />
     </LayoutShell>
