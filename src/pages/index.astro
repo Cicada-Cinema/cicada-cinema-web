@@ -2,12 +2,10 @@
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { PhotoGrid } from "@/components/PhotoGrid";
 import Layout from "../layouts/Layout.astro";
-import { buttonVariants } from "@/components/ui/button";
 import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
-import { cn } from "@/lib/utils";
 ---
 
-<Layout>
+<Layout displayBannerImage>
   <link
     slot="head"
     href="https://embed.prod.simpletix.com/assets/widget/widget.min.css?t=2026.02.18"
@@ -23,42 +21,6 @@ import { cn } from "@/lib/utils";
   <section class="page-container pt-16 pb-8">
     <h1 class="text-4xl mb-8">Now Showing at Cicada Cinema</h1>
     <SimpleTixMonthlyPinboard />
-  </section>
-
-  <section class="page-container pt-8 pb-16">
-    <h2 class="text-2xl mb-4">Cicada Cinema is opening a movie theater!</h2>
-    <p>
-      {`We're opening a physical, community movie theater on Bloomington's near
-      west side. Our fundraising campaign may be over, but you can still donate
-      to support Cicada Cinema! Please send checks to 818 W 6th St, Bloomington,
-      IN 47404 or you can donate online using `}
-      <a
-        href="https://www.paypal.com/donate/?cmd=_donations&business=donate@cicadacinema.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        PayPal
-      </a>{" "}
-      {`(donate@cicadacinema.com) or `}
-      <a
-        href="https://venmo.com/u/cicada_cinema"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Venmo
-      </a>
-      {` (@cicada_cinema).`}
-    </p>
-
-    <a
-      href="https://www.patronicity.com/project/cicada_cinema__bloomingtons_new_movie_theater"
-      class={cn(
-        buttonVariants({ size: "lg" }),
-        "mt-6 flex mx-auto w-fit rounded-none bg-black hover:bg-black/80 text-white no-underline",
-      )}
-    >
-      Learn more about the campaign
-    </a>
   </section>
 
   <section class="bg-black">

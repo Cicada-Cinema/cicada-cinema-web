@@ -18,4 +18,9 @@
     padding-top: 0;
     padding-bottom: 0;
   }
+
+  /* Tailwind's reset makes images block-level, which misaligns the arrows and the month. */
+  #smt_pinBoard .smt-date-control img {
+    display: inline;
+  }
 </style>

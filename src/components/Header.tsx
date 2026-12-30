@@ -46,12 +46,12 @@ export function Header({ logoSrc, navLinks }: HeaderProps) {
                   <>
                     <NavigationMenuTrigger>{label}</NavigationMenuTrigger>
                     <NavigationMenuContent>
-                      <ul className="flex flex-col gap-1 p-1 w-48">
+                      <ul className="flex flex-col gap-1 p-1 w-max">
                         {children.map((child) => (
                           <li key={child.href}>
                             <NavigationMenuLink
                               href={child.href}
-                              className="flex flex-col"
+                              className="flex-col items-start"
                             >
                               <span className="font-heading">
                                 {child.label}
