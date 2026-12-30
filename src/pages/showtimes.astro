@@ -17,7 +17,9 @@ import Layout from "../layouts/Layout.astro";
     defer
   ></script>
   <section class="page-container py-16">
-    <h1 class="text-4xl mb-8">Screenings Calendar</h1>
+    <h1 class="text-4xl mb-8">
+      Screenings <span class="max-md:hidden">Calendar</span>
+    </h1>
     {/* The month grid is too wide for phones, so they get the pinboard. */}
     <div class="md:hidden">
       <SimpleTixMonthlyPinboard />
