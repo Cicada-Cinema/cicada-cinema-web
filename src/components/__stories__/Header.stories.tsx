@@ -5,7 +5,7 @@ import type { NavLink } from "@/types/nav";
 const logoSrc = "/Cicada_Cinema_2024_icon_5-circle-white_80x@2x.avif";
 
 const defaultNavLinks: NavLink[] = [
-  { href: "/showtimes", label: "Showtimes" },
+  { href: "/tickets", label: "Tickets" },
   { href: "/archive", label: "Archive" },
   {
     label: "About Us",
@@ -55,8 +55,8 @@ export const Default: Story = {
     ).toHaveAttribute("href", "/");
 
     await expect(
-      canvas.getByRole("link", { name: /showtimes/i }),
-    ).toHaveAttribute("href", "/showtimes");
+      canvas.getByRole("link", { name: /tickets/i }),
+    ).toHaveAttribute("href", "/tickets");
     await expect(
       canvas.getByRole("link", { name: /archive/i }),
     ).toHaveAttribute("href", "/archive");

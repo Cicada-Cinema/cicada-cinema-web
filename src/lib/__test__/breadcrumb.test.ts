@@ -3,7 +3,7 @@ import { getBreadcrumbLabel } from "../breadcrumb";
 import type { NavLink } from "@/types/nav";
 
 const navLinks: NavLink[] = [
-  { href: "/showtimes", label: "Showtimes" },
+  { href: "/tickets", label: "Tickets" },
   {
     label: "About Us",
     children: [
@@ -19,7 +19,7 @@ describe("getBreadcrumbLabel", () => {
   });
 
   it("matches a top-level nav link", () => {
-    expect(getBreadcrumbLabel("/showtimes", navLinks)).toBe("Showtimes");
+    expect(getBreadcrumbLabel("/tickets", navLinks)).toBe("Tickets");
   });
 
   it("matches a nested dropdown link", () => {

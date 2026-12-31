@@ -4,7 +4,7 @@ import { LayoutShell } from "../LayoutShell";
 import type { NavLink } from "@/types/nav";
 
 const navLinks: NavLink[] = [
-  { href: "/showtimes", label: "Showtimes" },
+  { href: "/tickets", label: "Tickets" },
   { href: "/archive", label: "Archive" },
   {
     label: "About Us",
