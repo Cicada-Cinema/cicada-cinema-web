@@ -9,6 +9,9 @@ import sitemap from "@astrojs/sitemap";
 export default defineConfig({
   // Production origin: canonical URLs, Open Graph URLs and the sitemap use it.
   site: "https://cicadacinema.com",
+  // Pair with `html_handling: "drop-trailing-slash"` in wrangler.jsonc, which
+  // makes Cloudflare serve the prerendered pages without a slash too.
+  trailingSlash: "never",
   adapter: cloudflare({
     imageService: "passthrough",
     prerenderEnvironment: "node",
@@ -18,7 +21,7 @@ export default defineConfig({
     sitemap({
       // /archive is server-rendered and 404s while PAGE_ARCHIVE_ENABLED is
       // false (a runtime var in wrangler.jsonc). Drop this filter when it's on.
-      filter: (page) => !page.endsWith("/archive/"),
+      filter: (page) => !page.endsWith("/archive"),
     }),
   ],
   env: {

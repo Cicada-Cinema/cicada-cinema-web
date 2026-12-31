@@ -6,6 +6,8 @@
   "assets": {
     "directory": "dist/client",
     "binding": "ASSETS",
+    // Pair with `trailingSlash: "never"` in astro.config.mjs
+    "html_handling": "drop-trailing-slash",
   },
   "observability": {
     "enabled": true,
