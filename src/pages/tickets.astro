@@ -4,7 +4,7 @@ import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPin
 import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title="Showtimes | Cicada Cinema">
+<Layout title="Tickets | Cicada Cinema">
   <link
     slot="head"
     href="https://embed.prod.simpletix.com/assets/widget/widget.min.css?t=2026.02.18"
@@ -17,15 +17,9 @@ import Layout from "../layouts/Layout.astro";
     defer
   ></script>
   <section class="page-container py-16">
-    <h1 class="text-4xl mb-8">
-      Screenings <span class="max-md:hidden">Calendar</span>
-    </h1>
-    {/* The month grid is too wide for phones, so they get the pinboard. */}
-    <div class="md:hidden">
-      <SimpleTixMonthlyPinboard />
-    </div>
-    <div class="max-md:hidden">
-      <SimpleTixCalendar />
-    </div>
+    <h1 class="text-4xl mb-8">Tickets</h1>
+    <SimpleTixMonthlyPinboard />
+    <h2 class="text-4xl mt-16 mb-8">Screenings Calendar</h2>
+    <SimpleTixCalendar />
   </section>
 </Layout>

@@ -84,7 +84,7 @@ Please add a Storybook story for any new component so it can be reviewed and tes
 
 ## Ticketing
 
-The `/showtimes` page embeds [SimpleTix](https://www.simpletix.com)'s widget to list events. The widget's script and stylesheet load from SimpleTix in [`showtimes.astro`](src/pages/showtimes.astro), and the markup it reads lives in `src/components/simpletix/`. Each component there hard-codes Cicada Cinema's SimpleTix application ID, so a change to the ID has to be made in all of them.
+The `/tickets` page embeds [SimpleTix](https://www.simpletix.com)'s widget to list events. The widget's script and stylesheet load from SimpleTix in [`tickets.astro`](src/pages/tickets.astro), and the markup it reads lives in `src/components/simpletix/`. Each component there hard-codes Cicada Cinema's SimpleTix application ID, so a change to the ID has to be made in all of them.
 
 ---
 
