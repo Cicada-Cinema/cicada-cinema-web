@@ -1,5 +1,5 @@
 ---
-import { NewsletterSignup } from "@/components/NewsletterSignup";
+import { NewsletterSignupLink } from "@/components/NewsletterSignupLink";
 import { PhotoGrid } from "@/components/PhotoGrid";
 import Layout from "../layouts/Layout.astro";
 import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPinboard.astro";
@@ -24,7 +24,7 @@ import SimpleTixMonthlyPinboard from "@/components/simpletix/SimpleTixMonthlyPin
   </section>
 
   <section class="bg-black">
-    <NewsletterSignup client:load />
+    <NewsletterSignupLink />
   </section>
 
   <PhotoGrid
