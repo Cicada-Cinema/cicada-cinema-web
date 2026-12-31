@@ -1,0 +1,55 @@
+---
+// import { ImageWithText } from "@/components/ImageWithText";
+// import { buttonVariants } from "@/components/ui/button";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Before You Go | Cicada Cinema">
+  <section class="page-container py-8">
+    <h1 class="text-4xl mb-6">Directions & Parking Info</h1>
+    <img
+      src="/img/parking-map.webp"
+      alt="Map of parking options near Cicada Cinema and Friendly Beasts Cider Company. 30 free spaces in the parking lot in front of and behind the building. Free street parking on the east side of Fairview St. between 9th and 11th, on both sides of 11th St., and on both sides of Rogers St. (Rogers has a 2 hour limit before 5:00pm, except on Sundays). A parking garage approximately .25 miles away costs $.50 per hour and is a 5-10 minute walk along the B-Line Trail."
+      width="1080"
+      height="1350"
+      decoding="async"
+      class="mx-auto mb-6 h-auto w-full max-w-2xl"
+    />
+    <p class="mb-4 leading-relaxed">
+      Cicada Cinema is located right off the B-Line at 615 N Fairview St Suite
+      1. We share our lot with our neighbors at Friendly Beasts Cider Company,
+      and cannot always guarantee that parking will be available. Please refer
+      to the parking map for detailed parking information and alternate options.
+    </p>
+  </section>
+  <section class="page-container py-8">
+    <h2 class="text-2xl mb-4">Other Things to Know</h2>
+    <ul class="mb-4 ml-5 flex list-disc flex-col gap-2 leading-relaxed">
+      <li>
+        Our auditorium comfortably seats 58 patrons with 3 ADA accessible seats.
+      </li>
+      <li>
+        We are fully ADA compliant for those with wheelchairs or mobility
+        devices. This includes the lobby, restrooms, and auditorium.
+      </li>
+      <li>
+        If you need an ADA space and are attending with a guest, please call or
+        email us ahead of the show so we can have a companion seat available.
+      </li>
+      <li>
+        Wheelchairs, mobility devices, or strollers can be stored for you during
+        a screening if needed.
+      </li>
+      <li>
+        Single occupancy gender-neutral restrooms are located in the Cicada
+        Cinema lobby.
+      </li>
+      <li>
+        We do not currently offer Assisted Listening or Hearing Impaired devices
+        and generally do not offer Closed Captioning at our screenings. Closed
+        Captioning availability is determined by film distributors; some films
+        might not be enabled for it.
+      </li>
+    </ul>
+  </section>
+</Layout>

@@ -5,6 +5,8 @@ export default defineConfig((ctx) => ({
     name: "cicada-cinema",
     compatibilityDate: "2025-12-19",
     compatibilityFlags: ["nodejs_compat"],
+    // Pair with `trailingSlash: "never"` in astro.config.mjs
+    assets: { htmlHandling: "drop-trailing-slash" },
     observability: { enabled: true },
     env: {
       ASSETS: bindings.assets(),
