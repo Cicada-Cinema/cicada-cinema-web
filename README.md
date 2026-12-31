@@ -90,7 +90,7 @@ The `/tickets` page embeds [SimpleTix](https://www.simpletix.com)'s widget to li
 
 ## Deployment
 
-The site is deployed through Cloudflare Workers, configured in [`wrangler.jsonc`](wrangler.jsonc). Deployments happen automatically on merge to main. Manual deployment access requires a Cloudflare account.
+The site is deployed through Cloudflare Workers, configured in [`cloudflare.config.ts`](cloudflare.config.ts). Deployments happen automatically on merge to main. Manual deployment access requires a Cloudflare account.
 
 ### Deploying from your local machine
 

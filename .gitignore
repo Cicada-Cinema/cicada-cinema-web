@@ -37,3 +37,6 @@ pnpm-debug.log*
 #Storybook
 *storybook.log
 storybook-static
+
+# cf build output and local state
+.cloudflare/
