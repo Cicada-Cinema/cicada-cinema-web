@@ -34,6 +34,7 @@ export const Default: Story = {
   },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
+    await expect(canvas.getByText(/615 N Fairview, Suite 1/)).toBeVisible();
     await expect(canvas.getByText("Contact Us")).toBeVisible();
     await expect(canvas.getByLabelText("Letterboxd")).toBeVisible();
     await expect(canvas.getByLabelText("Instagram")).toBeVisible();
