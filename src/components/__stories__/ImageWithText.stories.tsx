@@ -112,8 +112,8 @@ export const LongText: Story = {
         </p>
         <p>
           Now, we are working on our next big project - a brick and mortar movie
-          house at 615 N Fairview, Suite 1, right next door to our friends at{" "}
-          <a href="#">Friendly Beasts</a>.
+          house at 615 N Fairview St Suite 1, Bloomington, IN 47404, right next
+          door to our friends at <a href="#">Friendly Beasts</a>.
         </p>
       </>
     ),
